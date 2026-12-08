@@ -31,12 +31,12 @@
 .guide-shop{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 7px;font-size:14px;margin:12px 0 15px;padding:10px 12px;background:#edf3ed;border-radius:7px;color:#294b3c}
 .guide-shop>a{font-weight:750;text-underline-offset:3px;color:inherit}.guide-shop>span:first-child{font-weight:650}.guide-shop.pending{background:#f4f1e8;color:#655b43}
 .plan-grid{grid-template-columns:minmax(0,1fr);gap:22px}.plan-side{display:grid;grid-template-columns:1fr 1fr;gap:20px}.plan-side>.legend{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px}.plan-side .subcard{margin:0}
-.route-tools{padding:0 27px 20px}.route-focus{display:flex;gap:7px;flex-wrap:wrap}.route-focus button,.route-zoom button{font:inherit;font-size:14px;font-weight:650;color:#294638;border:1px solid #c6d3ca;background:#fff;border-radius:7px;padding:9px 12px;cursor:pointer}
-.route-focus button[data-route-focus]:not([data-route-focus="all"]):before{content:"";display:inline-block;width:18px;border-top:4px solid var(--route-color);vertical-align:middle;margin-right:7px;border-radius:2px}.route-focus button[aria-pressed="true"]{background:#e5eee7;box-shadow:inset 0 0 0 1px #52715d;border-color:#52715d}.route-focus button[data-route-focus="control"]:before{border-top-style:dashed}
+.route-tools{padding:0 27px 20px}.route-filter-actions button,.route-zoom button{font:inherit;font-size:14px;font-weight:650;color:#294638;border:1px solid #c6d3ca;background:#fff;border-radius:7px;padding:9px 12px;cursor:pointer}
+
 .route-tools button:focus-visible,.plan-viewport:focus-visible{outline:3px solid #8a5da8;outline-offset:3px}.route-zoom{display:flex;align-items:center;gap:8px;margin-top:14px}.route-zoom output{font-size:14px;min-width:48px;text-align:center;font-weight:650}.route-zoom button:disabled{opacity:.4;cursor:default}.route-tools>p{font-size:14px;color:var(--muted);margin:12px 0 0}
-.plan-viewport{overflow:auto;overscroll-behavior:contain;background:#fff}.plan-viewport.is-zoomed{max-height:80vh}.plan-drawing{width:100%}.plan .plan-drawing svg{display:block;width:100%;height:auto;max-width:none}.plan figcaption{padding:12px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);background:#f6f8f4}.route-line{stroke-linecap:round;stroke-linejoin:round}.route-line.route-muted,.route-crossing.route-muted{opacity:.13}
-@media(max-width:760px){.route-tools{padding:0 18px 18px}.plan-grid{padding:0 18px 20px}.plan-side{grid-template-columns:1fr}.plan-side>.legend{grid-template-columns:1fr 1fr}.route-focus button{padding:8px;font-size:13px}}
-@media print{.route-tools{display:none!important}.plan-viewport,.plan-viewport.is-zoomed{max-height:none!important;overflow:visible!important}.plan-drawing{width:100%!important}.route-line.route-muted,.route-crossing.route-muted{opacity:1!important}.plan-side{display:grid;grid-template-columns:1fr 1fr}.plan-side>.legend{grid-template-columns:repeat(3,1fr)}.guide-shop{padding:5px 7px;font-size:9pt}.plan figcaption{display:none}}
+.plan-viewport{overflow:auto;overscroll-behavior:contain;background:#fff}.plan-viewport.is-zoomed{max-height:80vh}.plan-drawing{width:100%}.plan .plan-drawing svg{display:block;width:100%;height:auto;max-width:none}.plan figcaption{padding:12px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);background:#f6f8f4}.route-line{stroke-linecap:round;stroke-linejoin:round}.plan-drawing .route-hidden{display:none!important}
+@media(max-width:760px){.route-tools{padding:0 18px 18px}.plan-grid{padding:0 18px 20px}.plan-side{grid-template-columns:1fr}.plan-side>.legend{grid-template-columns:1fr 1fr}}
+@media print{.route-tools{display:none!important}.plan-viewport,.plan-viewport.is-zoomed{max-height:none!important;overflow:visible!important}.plan-drawing{width:100%!important}.plan-side{display:grid;grid-template-columns:1fr 1fr}.plan-side>.legend{grid-template-columns:repeat(3,1fr)}.guide-shop{padding:5px 7px;font-size:9pt}.plan figcaption{display:none}}
 
 /* Simple shopping checklist: items and their shops. */
 #panel-shopping .shop-header{align-items:center}
@@ -50,6 +50,10 @@
 .shopping-notes-details>summary{cursor:pointer;font-size:14px;font-weight:650;color:var(--muted)}
 @media(max-width:650px){#panel-shopping .shop-row{grid-template-columns:23px minmax(0,1fr);padding:19px 17px;gap:10px 12px}.shop-store{grid-column:2;border:0;padding:0}.shop-store-label{display:none}#panel-shopping .shop-header{display:flex;flex-wrap:wrap}}
 @media print{#panel-shopping .shop-row{grid-template-columns:18px minmax(0,1fr) 150px;padding:12px 0;gap:10px}.shop-store{grid-column:auto;border-left:1px solid var(--line);padding-left:12px}.shop-store-label{display:block;font-size:8pt}.shop-extra-link{font-size:8pt}}
+
+.route-filter-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.route-filter-header h3{font-size:17px;margin:0 0 6px}.route-filter-header p{margin:0;color:var(--muted);font-size:14px}.route-filter-actions{display:flex;gap:7px;flex-wrap:wrap}
+.route-filters{display:flex;flex-wrap:wrap;gap:14px 22px;margin-top:16px}.route-filters fieldset{border:0;padding:0;margin:0;min-width:0}.route-filters legend{padding:0;margin:0 0 8px;font-size:13px;font-weight:750;color:var(--muted)}.route-options{display:flex;flex-wrap:wrap;gap:8px}.route-options label{display:flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid #c6d3ca;border-radius:7px;font-size:14px;background:#fff;cursor:pointer}.route-options label:has(input:checked){background:#e5eee7;border-color:#52715d}.route-options input{width:19px;height:19px;margin:0;accent-color:#294b3c;flex-shrink:0}.route-options input:focus-visible{outline:3px solid #8a5da8;outline-offset:3px}
+@media(max-width:760px){.route-filters{display:grid}.route-options label{flex:1 1 145px}.route-filter-header p{line-height:1.5}}
 </style>
 </head>
 <body>
@@ -90,19 +94,23 @@
 
 <div class="tab-panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" tabindex="0" hidden><nav class="plan-links" aria-label="Plan sections"><a href="#route-plan">Route plan</a><a href="#before-paving">Before covering</a></nav>
 <section class="section plan-section" id="route-plan" aria-labelledby="plan-title"><div class="section-head"><div><h2 id="plan-title">The four-zone route plan</h2><p>Original beds and tree retained. O1–O4 are four possible outlets on one shared V4 schedule.</p></div></div><div class="route-tools" aria-label="Route display controls">
-<div class="route-focus" role="group" aria-label="Highlight a route">
-<button type="button" data-route-focus="all" aria-pressed="true">All routes</button>
-<button type="button" data-route-focus="feeds" aria-pressed="false" style="--route-color:#176fc1">25 mm feeds</button>
-<button type="button" data-route-focus="links" aria-pressed="false" style="--route-color:#008e9b">16 mm links</button>
-<button type="button" data-route-focus="planters" aria-pressed="false" style="--route-color:#8139a7">V4 planters</button>
-<button type="button" data-route-focus="supply" aria-pressed="false" style="--route-color:#d62e35">Water supply</button>
-<button type="button" data-route-focus="control" aria-pressed="false" style="--route-color:#22843e">Control duct</button>
-</div><div class="route-zoom" role="group" aria-label="Plan zoom">
+<div class="route-filter-header"><div><h3>Show routes on the map</h3><p>Tick any combination of zones. Untick a box to hide its pipes and watering lines.</p></div><div class="route-filter-actions"><button type="button" id="route-show-all">Show all</button><button type="button" id="route-hide-all">Hide all</button></div></div>
+<div class="route-filters">
+<fieldset><legend>Zones</legend><div class="route-options">
+<label><input type="checkbox" id="route-show-v1" data-route-visibility="v1" checked><span><strong>V1</strong> · Beds</span></label>
+<label><input type="checkbox" id="route-show-v2" data-route-visibility="v2" checked><span><strong>V2</strong> · Beds</span></label>
+<label><input type="checkbox" id="route-show-v3" data-route-visibility="v3" checked><span><strong>V3</strong> · Tree</span></label>
+<label><input type="checkbox" id="route-show-v4" data-route-visibility="v4" checked><span><strong>V4</strong> · Planters &amp; crossings</span></label>
+</div></fieldset>
+<fieldset><legend>Shared routes</legend><div class="route-options">
+<label><input type="checkbox" id="route-show-supply" data-route-visibility="supply" checked><span>Water supply</span></label>
+<label><input type="checkbox" id="route-show-control" data-route-visibility="control" checked><span>Control duct</span></label>
+</div></fieldset></div><div class="route-zoom" role="group" aria-label="Plan zoom">
 <button type="button" id="route-zoom-out" aria-label="Zoom out" disabled>−</button>
 <output id="route-zoom-level" aria-live="polite">100%</output>
 <button type="button" id="route-zoom-in" aria-label="Zoom in">+</button>
 <button type="button" id="route-zoom-fit">Fit width</button>
-</div><p id="route-focus-note" aria-live="polite">Showing all routes. Choose a coloured route to highlight it; use + for a closer view.</p>
+</div><p id="route-visibility-note" aria-live="polite">Showing all zones and shared routes.</p>
 </div><div class="plan-grid"><figure class="plan" style="margin:0"><div class="plan-viewport" id="plan-viewport" tabindex="0" role="region" aria-label="Irrigation plan; scroll to explore when zoomed"><div class="plan-drawing" id="plan-drawing"><svg role="img" aria-label="Garden irrigation route plan: original three zones and four optional outlets on a shared fourth zone" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="660" height="691" viewBox="0 0 660 691">
 <defs>
 <clipPath id="clip_1">
@@ -371,85 +379,85 @@
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M208096 199723H224054V260102H196701V244314H208138L208096 199723"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209698 201323H222454V258502H198301V245914H209739L209698 201323"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209698 201323H222454V258502H198301V245914H209739L209698 201323"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M210960 195906V177684H179839V195832L210960 195906"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209360 194302V179284H181439"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209360 184244H181439"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181439 179284V194236L209360 194302"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181450 189276 209372 189342"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209360 194302V179284H181439"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209360 184244H181439"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181439 179284V194236L209360 194302"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181450 189276 209372 189342"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M210910 173459V155117H179816V173445L210910 173459"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209310 171858V156717H181416"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209310 161677H181416"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181416 156717V171845L209310 171858"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181418 166885 209312 166898"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209310 171858V156717H181416"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M209310 161677H181416"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181416 156717V171845L209310 171858"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M181418 166885 209312 166898"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M170039 244283H160323V200001H169794L170039 244283"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M168430 242683H161923V201601H168203L168430 242683"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M168430 242683H161923V201601H168203L168430 242683"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M169846 281080V260041H124988V281180L169846 281080"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M168246 279484V261641H126588V279576L168246 279484"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M126578 275096 168236 275004"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M126568 270616 168226 270524"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M126558 266136 168216 266044"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M168246 279484V261641H126588V279576L168246 279484"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M126578 275096 168236 275004"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M126568 270616 168226 270524"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M126558 266136 168216 266044"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M91359 260099V281299H47456V229393H64317V260116L91359 260099"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M89759 261700V279698H49056"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M89759 275218H53536"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M89759 270738H58016"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M49056 279698V230993"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M53536 275218V230993"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M58016 270738V230993"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M49056 230993H62717V261718L89759 261700"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M58016 266180H89762"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M89759 261700V279698H49056"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M89759 275218H53536"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M89759 270738H58016"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M49056 279698V230993"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M53536 275218V230993"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M58016 270738V230993"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M49056 230993H62717V261718L89759 261700"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M58016 266180H89762"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M64299 209466V137400H47184V209488L64299 209466"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M62699 207868V139000"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M58059 207868V139000"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M62699 139000H48784V207886"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M53425 139000V207886"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M48784 207886 62699 207868"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M62699 207868V139000"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M58059 207868V139000"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M62699 139000H48784V207886"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M53425 139000V207886"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M48784 207886 62699 207868"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M68322 133265V114416H47247V133223L68322 133265"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M66722 131662V116016H48847"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M66722 121136H48847"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M48847 116016V131626L66722 131662"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M48857 126506 66732 126542"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M66722 131662V116016H48847"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M66722 121136H48847"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M48847 116016V131626L66722 131662"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M48857 126506 66732 126542"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="lawn">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="240" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#259500" d="M137321 167025V140472H91448V166975L137321 167025"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 165423V142072H93048"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 146872H93048"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 151672H123297"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M108056 151672H93048"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 156472H123297"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M108056 156472H93048"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 161272H93048"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M93048 142072V165376L135721 165423"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 165423V142072H93048"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 146872H93048"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 151672H123297"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M108056 151672H93048"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 156472H123297"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M108056 156472H93048"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M135721 161272H93048"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M93048 142072V165376L135721 165423"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="house">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M224054 199723V191805H219433V177722H224282V191805H224054"/>
@@ -474,7 +482,7 @@
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M47400 225301H26521V150339H47184"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M165063 201601 165176 242683"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M165063 201601 165176 242683"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="house">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M165255 284781 93851 284911"/>
@@ -483,7 +491,7 @@
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M178536 260041H196701"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M198301 252208H216076V201323"/>
+<path data-route-layer="v1" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M198301 252208H216076V201323"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Podium GA Model$0$L-Ss5570E-N----_0__IrrigationSystems_IRRIGATION PIPE">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" d="M107765 80266 107763 80177V80329Z" fill="#0000ff"/>
@@ -2455,29 +2463,29 @@
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#00dd37" d="M58713 143014 54546 147790"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__50">
-<path class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M56630 145402H52335"/>
-<path class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M56607 151678H52335"/>
+<path data-route-layer="supply" class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M56630 145402H52335"/>
+<path data-route-layer="supply" class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M56607 151678H52335"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__32">
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M211869 155385V170816 198145H205883V242122H170897"/>
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M89133 160476V165901H65651V134684"/>
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M65651 165901V238697"/>
+<path data-route-layer="v1" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M211869 155385V170816 198145H205883V242122H170897"/>
+<path data-route-layer="v2" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M89133 160476V165901H65651V134684"/>
+<path data-route-layer="v2" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M65651 165901V238697"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__40">
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M65651 238697H62757"/>
+<path data-route-layer="v2" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M65651 238697H62757"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__32">
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M211869 155385V129647"/>
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M213581 129647H70463V135951H67202V145402"/>
+<path data-route-layer="v1" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M211869 155385V129647"/>
+<path data-route-layer="v1" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M213581 129647H70463V135951H67202V145402"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__40">
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M170897 242122 168427 242136"/>
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M198532 242122V245914"/>
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M168246 261641V258984H199092V244948H198532"/>
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M211869 186850 209360 186793"/>
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M211869 165784H209310"/>
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M89133 160476H93048"/>
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M65651 134684 65657 131660"/>
+<path data-route-layer="v1" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M170897 242122 168427 242136"/>
+<path data-route-layer="v1" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M198532 242122V245914"/>
+<path data-route-layer="v1" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M168246 261641V258984H199092V244948H198532"/>
+<path data-route-layer="v1" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M211869 186850 209360 186793"/>
+<path data-route-layer="v1" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M211869 165784H209310"/>
+<path data-route-layer="v2" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M89133 160476H93048"/>
+<path data-route-layer="v2" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M65651 134684 65657 131660"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="house">
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M116795 219816V232237H154689V194306H142080V219601H116795V219816"/>
@@ -3954,25 +3962,25 @@
 <use data-text="C" xlink:href="#font_7_38" transform="matrix(14.741377,0,0,-14.741377,310.71955,39.72339)" fill="#ff0000"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__25">
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M218731 194997 213513 194993V186172"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 183772V174172"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 171772V162172"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 159772V150172"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 147772V138172"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 135772V126951H202927"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M200527 126951H190927"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M188527 126951H178927"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M176527 126951H166926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M164526 126951H154926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M152526 126951H142926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M140526 126951H130926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M128526 126951H118926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M116526 126951H106926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M104526 126951H94926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M92526 126951H82926"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M80526 126951H69940V133019"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 146633H54665"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M54756 152362H51135"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M218731 194997 213513 194993V186172"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 183772V174172"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 171772V162172"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 159772V150172"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 147772V138172"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M213513 135772V126951H202927"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M200527 126951H190927"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M188527 126951H178927"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M176527 126951H166926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M164526 126951H154926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M152526 126951H142926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M140526 126951H130926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M128526 126951H118926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M116526 126951H106926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M104526 126951H94926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M92526 126951H82926"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M80526 126951H69940V133019"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 146633H54665"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M54756 152362H51135"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="0">
 <use data-text="B" xlink:href="#font_7_37" transform="matrix(10.04122,0,0,-10.04122,727.4732,292.84959)"/>
@@ -4059,33 +4067,33 @@
 <use data-text="m" xlink:href="#font_7_80" transform="matrix(3.6853433,0,0,-3.6853433,196.76673,207.14966)"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__50">
-<path class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M117653 104945V116348H68973V134556H52335V151678"/>
+<path data-route-layer="supply" class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M117653 104945V116348H68973V134556H52335V151678"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__25">
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 152362V144248"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 141848V133735H58253"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M60653 133735H67771"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 152362V144248"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 141848V133735H58253"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M60653 133735H67771"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__32">
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M56630 145402H64448"/>
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M66854 145402H67202"/>
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M56607 151678H65651"/>
+<path data-route-layer="v1" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M56630 145402H64448"/>
+<path data-route-layer="v1" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M66854 145402H67202"/>
+<path data-route-layer="v2" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M56607 151678H65651"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__40">
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M61384 151678V153884H62699"/>
+<path data-route-layer="v2" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M61384 151678V153884H62699"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__32">
-<path class="route-line" data-route="feeds" transform="matrix(.0032975453,0,0,-.0032975453,479.88856,539.23727)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M0 1202.5C-664.12246 1202.5-1202.5 664.12246-1202.5 0-1202.5-664.12246-664.12246-1202.5 0-1202.5"/>
+<path data-route-layer="v1" class="route-line" data-route="feeds" transform="matrix(.0032975453,0,0,-.0032975453,479.88856,539.23727)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M0 1202.5C-664.12246 1202.5-1202.5 664.12246-1202.5 0-1202.5-664.12246-664.12246-1202.5 0-1202.5"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__25">
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M69940 133019 69979 133075 70015 133134 70048 133195 70077 133257 70103 133321 70124 133386 70142 133453 70157 133520 70167 133588 70173 133657 70176 133726 70175 133794 70169 133863 70160 133931 70147 133999 70130 134066 70109 134131 70084 134196 70056 134258 70024 134320 69989 134379 69951 134436 69909 134491 69864 134543 69816 134593 69766 134639 69713 134683 69657 134724 69600 134762 69540 134796 69478 134826 69415 134854 69350 134877 69284 134897 69217 134913 69149 134925 69081 134933 69012 134937H68944L68875 134934 68806 134926 68738 134914 68671 134899 68605 134880 68540 134857 68477 134830 68415 134800 68355 134766 68297 134729 68241 134689 68188 134646 68137 134599 68089 134550 68043 134498 68001 134443 67962 134387 67927 134328 67895 134267 67866 134204 67841 134140 67820 134075 67802 134008 67788 133941 67778 133872 67773 133804 67771 133735"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M69940 133019 69979 133075 70015 133134 70048 133195 70077 133257 70103 133321 70124 133386 70142 133453 70157 133520 70167 133588 70173 133657 70176 133726 70175 133794 70169 133863 70160 133931 70147 133999 70130 134066 70109 134131 70084 134196 70056 134258 70024 134320 69989 134379 69951 134436 69909 134491 69864 134543 69816 134593 69766 134639 69713 134683 69657 134724 69600 134762 69540 134796 69478 134826 69415 134854 69350 134877 69284 134897 69217 134913 69149 134925 69081 134933 69012 134937H68944L68875 134934 68806 134926 68738 134914 68671 134899 68605 134880 68540 134857 68477 134830 68415 134800 68355 134766 68297 134729 68241 134689 68188 134646 68137 134599 68089 134550 68043 134498 68001 134443 67962 134387 67927 134328 67895 134267 67866 134204 67841 134140 67820 134075 67802 134008 67788 133941 67778 133872 67773 133804 67771 133735"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__40">
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M108925 150575 110324 148434 112372 146901 114820 146160 117374 146301 119726 147308 121592 149058 122747 151341 123051 153881 122468 156371 121069 158513 119021 160046 116573 160787 114018 160646 111667 159639 109801 157889 108646 155606 108342 153066 108925 150575"/>
+<path data-route-layer="v3" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M108925 150575 110324 148434 112372 146901 114820 146160 117374 146301 119726 147308 121592 149058 122747 151341 123051 153881 122468 156371 121069 158513 119021 160046 116573 160787 114018 160646 111667 159639 109801 157889 108646 155606 108342 153066 108925 150575"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__16">
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M123297 161272V146872"/>
-<path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M108056 146872V161272"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M123297 161272V146872"/>
+<path data-route-layer="v2" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff7f00" d="M108056 146872V161272"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="VALVE NAMES">
 <use data-text="Z" xlink:href="#font_7_61" transform="matrix(7.7392237,0,0,-7.7392237,444.1151,377.02604)"/>
@@ -4378,12 +4386,12 @@
 <path transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="200" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#00dd37" d="M58691 162143 54524 166920"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__50">
-<path class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M52335 151678V164531H56607"/>
-<path class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M56607 158100H52335"/>
+<path data-route-layer="supply" class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M52335 151678V164531H56607"/>
+<path data-route-layer="supply" class="route-line" data-route="supply" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="750" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#d62e35" d="M56607 158100H52335"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__25">
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 152362V163573H54418"/>
-<path class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 157472H54832"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 152362V163573H54418"/>
+<path data-route-layer="control" class="route-line" data-route="control" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="650" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#22843e" d="M51135 157472H54832"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="VALVE NAMES">
 <use data-text="V" xlink:href="#font_7_57" transform="matrix(10.613792,0,0,-10.613792,429.352,595.96658)"/>
@@ -4405,14 +4413,14 @@
 <use data-text="4" xlink:href="#font_7_23" transform="matrix(10.613792,0,0,-10.613792,408.68586,594.697)"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__32">
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M56607 158100H64448V166700"/>
-<path class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M66852 166752H90505V162556"/>
+<path data-route-layer="v3" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M56607 158100H64448V166700"/>
+<path data-route-layer="v3" class="route-line" data-route="feeds" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M66852 166752H90505V162556"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__40">
-<path class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M90505 162556H115816V160745"/>
+<path data-route-layer="v3" class="route-line" data-route="links" transform="matrix(0,-.0032975453,-.0032975453,-0,959.35989,755.726)" stroke-width="580" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008e9b" d="M90505 162556H115816V160745"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="_d__32">
-<path class="route-line" data-route="feeds" transform="matrix(.0032975453,0,0,-.0032975453,409.6607,539.23727)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M-52.94422 1202.3348C-706.5554 1173.5535-1217.4524 627.89956-1203.215-26.19013-1188.9776-680.2798-654.8214-1203.1863-.57692-1203.4999"/>
+<path data-route-layer="v3" class="route-line" data-route="feeds" transform="matrix(.0032975453,0,0,-.0032975453,409.6607,539.23727)" stroke-width="680" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#176fc1" d="M-52.94422 1202.3348C-706.5554 1173.5535-1217.4524 627.89956-1203.215-26.19013-1188.9776-680.2798-654.8214-1203.1863-.57692-1203.4999"/>
 </g>
 </g>
 <g clip-path="url(#clip_9)">
@@ -4486,17 +4494,17 @@
 <path transform="matrix(.93151,0,0,-.93151,-150.06851,755.726)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M713 0H1191V99H713Z"/>
 </g>
 </g>
-<path class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M495.19096 197.04273V210.37635H185.66149"/>
-<path class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M173.45781 286.45625V397.8309"/>
-<path class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M173.45781 545.28469V642.5415H186.7709"/>
-<path class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M591.7109 183.70917H603.91458"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M501.8475 172.72858H495.19096V183.70917"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M495.19096 183.70917V210.37635H173.45781V259.78907"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 259.78907V495.08769"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 495.08769V642.5415H207.84998V691.16989H212.28768"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 259.78907H134.62795"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 495.08769H134.62795"/>
-<path class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M495.19096 183.70917H656.05758V181.35614"/>
+<path data-route-layer="v4" class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M495.19096 197.04273V210.37635H185.66149"/>
+<path data-route-layer="v4" class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M173.45781 286.45625V397.8309"/>
+<path data-route-layer="v4" class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M173.45781 545.28469V642.5415H186.7709"/>
+<path data-route-layer="v4" class="route-crossing" transform="matrix(1,0,0,-1,-85,741)" stroke-width="6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1a63d" d="M591.7109 183.70917H603.91458"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M501.8475 172.72858H495.19096V183.70917"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M495.19096 183.70917V210.37635H173.45781V259.78907"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 259.78907V495.08769"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 495.08769V642.5415H207.84998V691.16989H212.28768"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 259.78907H134.62795"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M173.45781 495.08769H134.62795"/>
+<path data-route-layer="v4" class="route-line" data-route="planters" transform="matrix(1,0,0,-1,-85,741)" stroke-width="2.8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8139a7" d="M495.19096 183.70917H656.05758V181.35614"/>
 <path transform="matrix(1,0,0,-1,-85,741)" d="M130.62795 495.08769C130.62795 492.87855 132.41881 491.08769 134.62795 491.08769 136.83708 491.08769 138.62795 492.87855 138.62795 495.08769 138.62795 497.2968 136.83708 499.08769 134.62795 499.08769 132.41881 499.08769 130.62795 497.2968 130.62795 495.08769Z" fill="#ffffff"/>
 <path transform="matrix(1,0,0,-1,-85,741)" stroke-width="1.5" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#802ea6" d="M130.62795 495.08769C130.62795 492.87855 132.41881 491.08769 134.62795 491.08769 136.83708 491.08769 138.62795 492.87855 138.62795 495.08769 138.62795 497.2968 136.83708 499.08769 134.62795 499.08769 132.41881 499.08769 130.62795 497.2968 130.62795 495.08769Z"/>
 <path transform="matrix(1,0,0,-1,-85,741)" d="M141.72603 497.36988H165.73203V514.3699H141.72603Z" fill="#ffffff"/>
@@ -6452,6 +6460,7 @@
 <div class="legend-item"><span class="swatch" style="--c:#8139a7"></span><span><strong>Purple · V4</strong>Shared 25 mm planter feed.</span></div>
 <div class="legend-item"><span class="swatch" style="--c:#176fc1"></span><span><strong>Blue · V1–V3</strong>Original 25 mm zone feeds.</span></div>
 <div class="legend-item"><span class="swatch" style="--c:#008e9b"></span><span><strong>Cyan · plain feed</strong>16 mm links and tree ring.</span></div>
+<div class="legend-item"><span class="swatch" style="--c:#ff7f00"></span><span><strong>Orange · dripline</strong>Watering lines in V1 and V2 beds.</span></div>
 <div class="legend-item"><span class="swatch" style="--c:#d62e35"></span><span><strong>Red · supply</strong>W to the central valves.</span></div>
 <div class="legend-item"><span class="swatch dash" style="--c:#22843e"></span><span><strong>Green dashed · control</strong>One duct from C to the valves.</span></div>
 <div class="legend-item"><span class="swatch" style="--c:#a57b1c"></span><span><strong>Gold · X1–X4</strong>Added-route crossings only.</span></div></div>
@@ -6459,9 +6468,9 @@
 <div class="subcard"><h3>Existing zones</h3><table class="zone-table"><tbody><tr><td>V1</td><td>Beds · 6.7 L/min</td></tr><tr><td>V2</td><td>Beds · 8.4 L/min</td></tr><tr><td>V3</td><td>Tree · about 0.757 L/min</td></tr><tr><td>V4</td><td>Planters · flow to suit emitters</td></tr></tbody></table><p style="margin-top:12px">Keep the four zones separate. Keep the central valve area accessible; enclosure size follows the actual assembly.</p></div></aside></div><div class="inline-note plan-note"><strong>Sleeve every water route beneath paving</strong>—red, blue, cyan and purple. Keep branch fittings accessible. Routes are proposals for on-site adaptation; do not scale this resized plan.</div></section>
 <section class="section check-section" id="before-paving" aria-labelledby="check-title"><div class="section-head"><div><h2 id="check-title">Before covering</h2><p>Complete these checks while the routes are still visible.</p></div><span class="progress" id="check-progress">0 of 7 checked</span></div><div class="tasks"><label class="task"><input type="checkbox" id="check-positions" data-kind="check"><span><strong>Agree the endpoints</strong><span>Controller C, actual supply W, central valves and the four possible planter outlets. Keep the service area and final supply route accessible.</span></span></label><label class="task"><input type="checkbox" id="check-routes" data-kind="check"><span><strong>Protect every route below paving</strong><span>Include red supply, blue zone pipes, cyan plain-feed links and purple V4. X1–X4 identify the added route’s crossing areas only; count separate pipes sharing a trench.</span></span></label><label class="task"><input type="checkbox" id="check-buried" data-kind="check"><span><strong>Use continuous pipe beneath paving</strong><span>Use suitable sleeves and sweeping bends. Keep tees, joints and removable caps accessible in beds or the service area.</span></span></label><label class="task"><input type="checkbox" id="check-depth" data-kind="check"><span><strong>Confirm the installation details on site</strong><span>Check utilities, roots, footings and drainage. Agree finished levels, cover, mechanical/frost protection and service separation.</span></span></label><label class="task"><input type="checkbox" id="check-duct" data-kind="check"><span><strong>Prove the control duct is usable</strong><span>Pull-test it, retain a drawcord and seal the ends. No remote control or sensor network is required for the shared V4 outlets.</span></span></label><label class="task"><input type="checkbox" id="check-test" data-kind="check"><span><strong>Test the water pipes before covering</strong><span>Flush and pressure-test them; cap and label all open ends. Leave the unused V4 outlets capped and V4 switched off.</span></span></label><label class="task"><input type="checkbox" id="check-record" data-kind="check"><span><strong>Photograph and record the routes</strong><span>Record depths and positions from fixed points and mark the installed routes on the plan before backfill and paving.</span></span></label></div><div class="notes"><label for="site-notes">On-site changes / installer notes</label><textarea id="site-notes" placeholder="Record changed routes, extra lengths, final outlets and test/photo references."></textarea></div>
 <div class="detail-box"><div class="deferred"><div><h3>Fit later, where accessible</h3><p>Valves, filters, regulators, controller cable and emitters. Check the tree and planter components at their actual low flows. Keep winter drain/blow-out access practical.</p></div><div><h3>Outside the simplified scope</h3><p>Remote Jumbo boxes, extra zones, expansion wiring, a sensor duct grid, custom relay/motor panels and speculative pool services. A new tank or pump is not an automatic purchase.</p></div></div><div class="question"><h3>The one question for the plumber</h3><blockquote>Does the separate garden water supply already have suitable backflow protection for automatic irrigation, or would anything need adding?</blockquote><p class="quiet" style="margin-top:9px;margin-bottom:0">Capped pipework can be laid while equipment remains undecided if the final supply route stays accessible. Confirm protection before connection and operation.</p></div>
-<details class="audit"><summary>How the quantities were checked</summary><p>Original A3 Rev.1 drawing at its stated 1:50 scale, with the added Rev.4 V4 route. Approximately 41.2 m of original 25 mm pipe + 21.3 m of V4 pipe = 62.5 m drawn, before vertical connections and site changes. Approximately 9.1 m of plain 16 mm pipe and 17.2 m of control route are shown.</p><p>The sleeve check treats water pipes outside the drawn planting beds as potentially beneath paving: red 6.1 m + blue 30.9 m + cyan 2.6 m + purple 10.6 m ≈ 50.1 m. The 70 m allowance adds about 20 m for accessible ends, cuts and adjustments. This counts each pipe, not just trench length. Unshown off-plan supply routes are excluded.</p><p>The 100 m water-pipe purchase includes the original 50 m allowance and the 30 m V4 allowance; do not add them again. Final routing and fitting quantities can be adapted on site. The original 200 m emitter dripline purchase can remain a later planting-stage item where access is retained.</p><p>Base drawing: SMART RAIN DESIGN JC47296 Rev.1. Rev.5.1 overlays and quantities are a proposed simplification, not approval by the original designer. Current product-price checks and basket notes are recorded in the Shopping list tab.</p><div class="sources"><a href="https://www.polypipe.com/sites/default/files/1696942695_pp_polypipe_product_guide_2023_digital_v2.pdf" target="_blank" rel="noopener">Polypipe duct dimensions</a><a href="https://lit.plasson.co.uk/price-catalogue/70/" target="_blank" rel="noopener">Plasson fitting instructions</a><a href="https://www.waterregsuk.co.uk/topics/all-faqs/hose-union-taps-supplying-watering-systems/" target="_blank" rel="noopener">Water supply guidance</a></div></details></div></section>
+<details class="audit"><summary>How the quantities were checked</summary><p>Original A3 Rev.1 drawing at its stated 1:50 scale, with the added Rev.4 V4 route. Approximately 41.2 m of original 25 mm pipe + 21.3 m of V4 pipe = 62.5 m drawn, before vertical connections and site changes. Approximately 9.1 m of plain 16 mm pipe and 17.2 m of control route are shown.</p><p>The sleeve check treats water pipes outside the drawn planting beds as potentially beneath paving: red 6.1 m + blue 30.9 m + cyan 2.6 m + purple 10.6 m ≈ 50.1 m. The 70 m allowance adds about 20 m for accessible ends, cuts and adjustments. This counts each pipe, not just trench length. Unshown off-plan supply routes are excluded.</p><p>The 100 m water-pipe purchase includes the original 50 m allowance and the 30 m V4 allowance; do not add them again. Final routing and fitting quantities can be adapted on site. The original 200 m emitter dripline purchase can remain a later planting-stage item where access is retained.</p><p>Base drawing: SMART RAIN DESIGN JC47296 Rev.1. Rev.5.1 overlays and quantities are a proposed simplification, not approval by the original designer. Products and shop links are recorded in the Shopping list tab.</p><div class="sources"><a href="https://www.polypipe.com/sites/default/files/1696942695_pp_polypipe_product_guide_2023_digital_v2.pdf" target="_blank" rel="noopener">Polypipe duct dimensions</a><a href="https://lit.plasson.co.uk/price-catalogue/70/" target="_blank" rel="noopener">Plasson fitting instructions</a><a href="https://www.waterregsuk.co.uk/topics/all-faqs/hose-union-taps-supplying-watering-systems/" target="_blank" rel="noopener">Water supply guidance</a></div></details></div></section>
 </div>
-<footer class="footer"><p>JC47296 · Proposed Rev.5.2 · 30 November 2026</p><p class="interaction">Use “Save updated copy” to keep your quantities, checks and notes with this file.</p></footer>
+<footer class="footer"><p>JC47296 · Proposed Rev.5.2 · 30 November 2026</p><p class="interaction">Use “Save updated copy” to keep your purchase ticks, map choices, checks and notes with this file.</p></footer>
 </main>
 <script id="saved-state" type="application/json">{}</script>
 <script id="shopping-data" type="application/json">{"products": [{"id": "water25", "label": "25 mm water pipe", "product": "Black PE100 HDPE irrigation pipe · 25 mm · SDR11 · 50 m coil", "retailer": "UK Flow Centre", "url": "https://ukflowcentre.co.uk/products/poly-black-water-pipe?variant=53063258833224", "packSize": 50, "packLabel": "50 m coil", "unit": "m"}, {"id": "plain16", "label": "Plain 16 mm LDPE pipe", "product": "Caudal plain LDPE pipe · 16 mm OD / 13.6 mm ID · 25 m · 4 bar", "retailer": "UK Flow Centre", "url": "https://ukflowcentre.co.uk/products/solid-pipe-16mm-x-25m-black-irrigation-pipe-4-bar?variant=53294517322056", "packSize": 25, "packLabel": "25 m roll", "unit": "m"}, {"id": "sleeves", "label": "Water-pipe sleeves", "product": "Blue twinwall water duct · 63 mm OD / 50 mm ID · 50 m coil", "retailer": "Landscape Plastics", "url": "https://www.landscapeplastics.co.uk/twinwall-coils/blue-twinwall-duct-63mm-x-50m-coil.html", "packSize": 50, "packLabel": "50 m coil", "unit": "m"}, {"id": "control", "label": "Control duct", "product": "Black twinwall control duct · 40 mm OD / 32 mm ID · 50 m coil", "retailer": "Landscape Plastics", "url": "https://www.landscapeplastics.co.uk/twinwall-coils/GWPM398.html", "packSize": 50, "packLabel": "50 m coil", "unit": "m"}, {"id": "caps", "label": "V4 outlet caps & support liners", "product": "Jason 25 mm end cap + Plasson 25 mm SDR11 support liner", "retailer": "UK Flow Centre", "url": "https://ukflowcentre.co.uk/products/jason-end-cap?variant=52814411497800", "packSize": 1, "packLabel": "cap + liner pair", "unit": "each", "links": [{"url": "https://ukflowcentre.co.uk/products/plasson-pipe-liner?variant=53077981397320", "label": "Support liners"}]}, {"id": "cord", "label": "Drawcord", "product": "Drawcord supplied with the selected control duct", "retailer": "Landscape Plastics", "url": "https://www.landscapeplastics.co.uk/twinwall-coils/GWPM398.html", "packSize": 50, "packLabel": "included drawstring", "unit": "m"}, {"id": "fittings", "label": "Fittings, seals and labels", "product": "Installer to specify and supply as needed", "retailer": "", "url": "", "packSize": null, "packLabel": "site kit", "unit": "kit"}]}</script>
@@ -6502,23 +6511,24 @@ const tabs=[...document.querySelectorAll('[role=tab]')];tabs.forEach((tab,i)=>{t
 function routeHash(){if(['#materials','#route-plan','#before-paving','#plan'].includes(location.hash))selectTab('plan');else if(!location.hash||['#what-its-for','#explained'].includes(location.hash))selectTab('explained');else selectTab('shopping');}routeHash();window.addEventListener('hashchange',routeHash);
 
 const routeViewport=$('#plan-viewport'),routeDrawing=$('#plan-drawing');
-const focusDescriptions={all:'Showing all routes. Choose a coloured route to highlight it; use + for a closer view.',feeds:'Blue: the separate 25 mm feeds for the original V1–V3 zones.',links:'Cyan: the smaller 16 mm plain-feed links and tree ring.',planters:'Purple: the shared V4 feed to outlets O1–O4. Gold marks its added crossing areas.',supply:'Red: the water supply connections at the central valve area.',control:'Green dashed: the control-cable duct from controller C to the central valves.'};
-function focusRoute(name){
- document.querySelectorAll('[data-route-focus]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.routeFocus===name)));
- routeDrawing.querySelectorAll('.route-line').forEach(path=>path.classList.toggle('route-muted',name!=='all'&&path.dataset.route!==name));
- routeDrawing.querySelectorAll('.route-crossing').forEach(path=>path.classList.toggle('route-muted',name!=='all'&&name!=='planters'));
- $('#route-focus-note').textContent=focusDescriptions[name];
+const routeChoices=[...document.querySelectorAll('[data-route-visibility]')];
+const routeNames={v1:'V1 beds',v2:'V2 beds',v3:'V3 tree',v4:'V4 planters & crossings',supply:'water supply',control:'control duct'};
+function updateRouteVisibility(){
+ const visible=new Set(routeChoices.filter(input=>input.checked).map(input=>input.dataset.routeVisibility));
+ routeDrawing.querySelectorAll('[data-route-layer]').forEach(path=>path.classList.toggle('route-hidden',!visible.has(path.dataset.routeLayer)));
+ $('#route-visibility-note').textContent=visible.size===routeChoices.length?'Showing all zones and shared routes.':visible.size?'Showing: '+[...visible].map(name=>routeNames[name]).join(', ')+'.':'All routes hidden. The garden layout remains visible.';
 }
-document.querySelectorAll('[data-route-focus]').forEach(button=>button.addEventListener('click',()=>focusRoute(button.dataset.routeFocus)));
+routeChoices.forEach(input=>input.addEventListener('input',updateRouteVisibility));
+for(const [id,checked] of [['route-show-all',true],['route-hide-all',false]])$('#'+id).addEventListener('click',()=>{routeChoices.forEach(input=>input.checked=checked);updateRouteVisibility();persist();});
 let routeZoom=100;
 function setRouteZoom(value){routeZoom=Math.max(100,Math.min(300,value));routeDrawing.style.width=routeZoom+'%';routeViewport.classList.toggle('is-zoomed',routeZoom>100);$('#route-zoom-level').textContent=routeZoom+'%';$('#route-zoom-out').disabled=routeZoom===100;$('#route-zoom-in').disabled=routeZoom===300;if(routeZoom===100){routeViewport.scrollLeft=0;routeViewport.scrollTop=0;}}
 $('#route-zoom-in').addEventListener('click',()=>setRouteZoom(routeZoom+50));
 $('#route-zoom-out').addEventListener('click',()=>setRouteZoom(routeZoom-50));
 $('#route-zoom-fit').addEventListener('click',()=>setRouteZoom(100));
-focusRoute('all');setRouteZoom(100);
+updateRouteVisibility();setRouteZoom(100);
 
 $('#print').addEventListener('click',()=>window.print());
-$('#save-copy').addEventListener('click',()=>{const state=capture(),copy=document.documentElement.cloneNode(true);copy.querySelector('#saved-state').textContent=JSON.stringify(state).replace(/</g,'\\u003c');for(const el of copy.querySelectorAll('input,textarea')){const stateId=el.dataset.sync||el.id;if(!Object.prototype.hasOwnProperty.call(state,stateId))continue;const val=state[stateId];if(el.type==='checkbox'){if(val)el.setAttribute('checked','');else el.removeAttribute('checked');}else if(el.tagName==='TEXTAREA')el.textContent=val;else el.setAttribute('value',val);}const blob=new Blob(['<!DOCTYPE html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Garden_Irrigation_Rev5_2_Updated.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Updated HTML downloaded with your purchase ticks, quantities and notes.';});
+$('#save-copy').addEventListener('click',()=>{const state=capture(),copy=document.documentElement.cloneNode(true);copy.querySelector('#saved-state').textContent=JSON.stringify(state).replace(/</g,'\\u003c');for(const el of copy.querySelectorAll('input,textarea')){const stateId=el.dataset.sync||el.id;if(!Object.prototype.hasOwnProperty.call(state,stateId))continue;const val=state[stateId];if(el.type==='checkbox'){if(val)el.setAttribute('checked','');else el.removeAttribute('checked');}else if(el.tagName==='TEXTAREA')el.textContent=val;else el.setAttribute('value',val);}const blob=new Blob(['<!DOCTYPE html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Garden_Irrigation_Rev5_2_Updated.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Updated HTML downloaded with your purchase ticks, map choices, checks and notes.';});
 })();
 
 </script>
